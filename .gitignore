@@ -1,0 +1,26 @@
+# Maven
+*.log
+*.xml.versionsBackup
+*.versionsBackup
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IDE
+.idea/
+.classpath
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Derby Database
+derby.log
+carddb/
+
+# Logs
+logs/
+
+# Docker
+docker-compose.yml
+Dockerfile
